@@ -66,6 +66,4 @@ Note that projects built for .NET 3.5, that's the limitation of our hosting so i
 
 8. Create a user by "Create an account" on the main page. First user in the database will be automatically assigned to Admins role, subsequent are normal users unless added there manually (Admins have special control page for that, see the links on the home page)
 
-9. Open Tracker main page again, and either log in or refresh the page. The user should run in the Admin role now - there will be some additional controlling stuff shown.
-
-10. Enjoy.
+9. Enjoy.
