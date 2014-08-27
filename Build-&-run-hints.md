@@ -1,5 +1,5 @@
 ### Prerequisites:
-- Visual Studio 2010, Service Pack 1. It could be higher in our fork if you take efforts to upgrade it, but in this repo for the moment commits are accepted for VS 2010 only.
+- Visual Studio 2010, Service Pack 1. It could be higher in your fork if you take efforts to upgrade the project, but in this repo for the moment commits are accepted for VS 2010 only.
 - IIS 7 or higher.
 - MS SQL Server 2005 (could be Express) or higher.
 
