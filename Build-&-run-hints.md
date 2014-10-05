@@ -10,9 +10,7 @@ Note that projects built for .NET 3.5, that's the limitation of our hosting so i
 ### Hints on setting up the development environment for the first time:
 
 1. Download & copy log4net from apache.org.  
-	Original log4net normally has versions for different versions of the framework, use one for .NET (i.e. not for e.g. Mono), and for the version 3.5 of the framework.
-	`log4net.dll` should be placed into `\<project_dir\>\Externals\log4net\` folder
-	(along with `log4net.xml` if you wish), so the subtree should look like that:
+	Original log4net archive normally has binaries built for different flavours of the framework, use one for .NET (i.e. make sure it's not for e.g. Mono) version 3.5. `log4net.dll` should be placed into `\<project_dir\>\Externals\log4net\` folder (along with `log4net.xml` if you wish), so the subtree should look like that:
 
 		<project_dir>   <- normally name is "flytrace", but could be any.
 		|
