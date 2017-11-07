@@ -3,7 +3,7 @@
 In dev environment it runs with LocalDB and IIS Exress that come with VS, and supposed to be used with "real" IIS and MS SQL in production.
 
 ***
-### Hints on setting up the development environment for the first time:
+### Hints on setting up a development environment for the first time:
 
 1. In the Visual Studio, build the whole solution and run Tracker application. By default it runs under IIS Express, and using LocalDB with ready-made but empty schema.
 
