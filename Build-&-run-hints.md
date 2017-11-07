@@ -1,9 +1,6 @@
 ### Prerequisites:
-- Visual Studio 2013 with Update 4, any edition.
+- Visual Studio 2015 or higher. Tested on 2015 Enterprise, but Professional edition should be right too.
 In dev environment it runs with LocalDB and IIS Exress that come with VS, and supposed to be used with "real" IIS and MS SQL in production.
-
-Note that projects built for .NET 3.5, this is the limitation of our hosting so it shouldn't be changed.
-
 
 ***
 ### Hints on setting up the development environment for the first time:
@@ -16,4 +13,6 @@ Note that projects built for .NET 3.5, this is the limitation of our hosting so 
 
 4. If you need to reset the db, just replace the LocalDB files (\flytrace\Tracker\App_Data\Flytrace*.*) with those from Git.
 
-5. Enjoy.
+5. There is a little part written in React, for that package.json has been set up, and .jsx-*.bat files created that allow to build/watch debug and build release version of the corresponding javascript files.
+
+6. Enjoy.
